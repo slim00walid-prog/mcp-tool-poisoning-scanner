@@ -1,0 +1,15 @@
+{
+  "name": "mcp-tool-poisoning-scanner",
+  "version": "0.1.0",
+  "description": "A security linter for MCP servers — detects prompt-injection and tool-poisoning attacks hidden in tool descriptions, parameter names, and unicode. Point it at any MCP server before you trust it.",
+  "type": "module",
+  "bin": { "mcp-scan": "./scan.js" },
+  "main": "scan.js",
+  "scripts": { "test": "node scan.js --file examples/poisoned-server.json" },
+  "engines": { "node": ">=20" },
+  "dependencies": {},
+  "author": "Walid Slim <slim00walid@gmail.com>",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/slim00walid-prog/mcp-tool-poisoning-scanner" },
+  "keywords": ["mcp", "model-context-protocol", "security", "prompt-injection", "tool-poisoning", "ai-safety", "supply-chain"]
+}
